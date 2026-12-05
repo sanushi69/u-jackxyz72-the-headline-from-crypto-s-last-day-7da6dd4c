@@ -1,0 +1,9 @@
+The Headline From Crypto's Last Day
+
+Write the newspaper headline from crypto's last day in one line.
+
+Write the newspaper headline from crypto's last day. One line only. The funniest, sharpest headline wins.
+
+Bounty: https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c
+Deadline: 2026-12-05T14:25:00Z (21:25 WIB). Prizes: 1st $1, 2nd $0.60, 3rd $0.40 (total $2).
+Gate: /output/entry.txt must be UTF-8 text of 1 to 200 characters, one line.
